@@ -1,0 +1,490 @@
+/* Reset y Variables */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-primary: #2b231f;
+    --color-accent: #d4af37;
+    --color-dark: #2c3e50;
+    --color-gray: #95a5a6;
+    --color-light-gray: #ecf0f1;
+    --color-white: #ffffff;
+    --whatsapp-green: #25d366;
+    --call-blue: #3498db;
+    --max-width: 1200px;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: var(--color-dark);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--color-white);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 15px 0;
+}
+
+.navbar-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.contact-link {
+    color: var(--color-primary);
+    text-decoration: none;
+    font-weight: 500;
+    padding: 8px 20px;
+    border: 2px solid var(--color-primary);
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.contact-link:hover {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+/* Ad Container */
+.ad-container {
+    background-color: var(--color-light-gray);
+    padding: 30px 0;
+    text-align: center;
+}
+
+.ad-placeholder {
+    background-color: #bdc3c7;
+    color: var(--color-dark);
+    padding: 30px;
+    border-radius: 5px;
+    font-weight: 500;
+    margin: 0 auto;
+    max-width: 728px;
+    min-height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Hero Slider */
+.hero-slider {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.heroSwiper {
+    width: 100%;
+    height: 550px;
+    max-height: 550px;
+}
+
+.heroSwiper .swiper-slide {
+    width: 100%;
+    height: 100%;
+}
+
+.heroSwiper .swiper-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.heroSwiper .swiper-pagination-bullet {
+    background-color: var(--color-white);
+    opacity: 0.7;
+    width: 12px;
+    height: 12px;
+}
+
+.heroSwiper .swiper-pagination-bullet-active {
+    background-color: var(--color-accent);
+    opacity: 1;
+}
+
+.heroSwiper .swiper-button-next,
+.heroSwiper .swiper-button-prev {
+    color: var(--color-white);
+    background-color: rgba(0, 0, 0, 0.3);
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.heroSwiper .swiper-button-next:hover,
+.heroSwiper .swiper-button-prev:hover {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.heroSwiper .swiper-button-next::after,
+.heroSwiper .swiper-button-prev::after {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Info Edificio */
+.info-edificio {
+    padding: 60px 0;
+    background-color: var(--color-white);
+}
+
+.section-title {
+    font-size: 2rem;
+    color: var(--color-primary);
+    text-align: center;
+    margin-bottom: 40px;
+    font-weight: 700;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 20px;
+    background-color: var(--color-light-gray);
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.info-icon {
+    font-size: 3rem;
+    color: var(--color-accent);
+    margin-bottom: 15px;
+}
+
+.info-content h3 {
+    font-size: 2.5rem;
+    color: var(--color-primary);
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.info-content p {
+    color: var(--color-gray);
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/* Ubicación & Contacto */
+.ubicacion-contacto {
+    padding: 60px 0;
+    background-color: var(--color-light-gray);
+}
+
+.ubicacion-contacto-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.ubicacion-section h2,
+.contacto-section h2 {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.map-container {
+    width: 100%;
+    height: 400px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.contact-description {
+    color: var(--color-gray);
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.contact-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 18px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--color-white);
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.btn-whatsapp {
+    background-color: var(--whatsapp-green);
+}
+
+.btn-whatsapp:hover {
+    background-color: #20ba5a;
+}
+
+.btn-llamar {
+    background-color: var(--call-blue);
+}
+
+.btn-llamar:hover {
+    background-color: #2980b9;
+}
+
+.btn-email {
+    background-color: var(--color-primary);
+}
+
+.btn-email:hover {
+    background-color: #2c5282;
+}
+
+.btn i {
+    font-size: 1.3rem;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--color-dark);
+    color: var(--color-white);
+    text-align: center;
+    padding: 30px 0;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* Responsive Design - Mobile First */
+@media (max-width: 768px) {
+    .logo {
+        font-size: 1.2rem;
+    }
+
+    .contact-link {
+        padding: 6px 15px;
+        font-size: 0.9rem;
+    }
+
+    .heroSwiper {
+        height: 350px;
+        max-height: 350px;
+    }
+
+    .section-title {
+        font-size: 1.5rem;
+    }
+
+    .info-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .info-item {
+        padding: 20px 15px;
+    }
+
+    .info-icon {
+        font-size: 2.5rem;
+    }
+
+    .info-content h3 {
+        font-size: 2rem;
+    }
+
+    .ubicacion-contacto-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .ubicacion-section h2,
+    .contacto-section h2 {
+        text-align: center;
+    }
+
+    .map-container {
+        height: 300px;
+    }
+
+    .contact-description {
+        text-align: center;
+    }
+
+    .ad-placeholder {
+        padding: 20px;
+        min-height: 70px;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .heroSwiper {
+        max-height: 350px;
+        height: auto;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .btn {
+        padding: 15px 25px;
+        font-size: 1rem;
+    }
+
+    .section-title {
+        font-size: 1.3rem;
+    }
+}
+
+/* Animaciones suaves */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.info-item,
+.btn {
+    animation: fadeIn 0.6s ease-out;
+}
+/* --- Estilos para la Sección Wiki del Edificio --- */
+.building-wiki {
+    padding: 60px 20px;
+    background-color: #f9f9f9; /* Color de fondo gris claro */
+}
+
+.wiki-content-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column; /* En móviles, se apila verticalmente */
+    gap: 30px;
+}
+
+/* Contenedor de la imagen (Estilo Wiki) */
+.wiki-image-box {
+    border: 1px solid #ccc; /* Borde sutil como en la wiki */
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 4px;
+    width: 100%; /* Ancho completo en móvil */
+    box-sizing: border-box;
+}
+
+.wiki-image-box img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid #ddd; /* Borde interno fino */
+}
+
+.wiki-caption {
+    padding-top: 8px;
+    font-size: 0.9rem;
+    color: #666;
+    text-align: center;
+}
+
+/* Contenedor del texto */
+.wiki-text-box {
+    padding: 0 10px;
+}
+
+.wiki-text-box h2 {
+    color: #333;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #e1e1e1; /* Línea debajo del título */
+    padding-bottom: 10px;
+}
+
+.wiki-text-box p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* --- Media Query para PC y Tablets Grandes --- */
+@media (min-width: 768px) {
+    .wiki-content-container {
+        flex-direction: row; /* En pantallas grandes, se pone lado a lado */
+        align-items: flex-start; /* Alinea la caja de imagen y texto arriba */
+    }
+
+    .wiki-image-box {
+        width: 40%; /* La imagen ocupa el 40% del ancho */
+        flex-shrink: 0; /* Evita que la imagen se encoja */
+    }
+
+    .wiki-text-box {
+        width: 60%; /* El texto ocupa el 60% restante */
+        padding-left: 40px; /* Espacio entre imagen y texto */
+    }
+}
